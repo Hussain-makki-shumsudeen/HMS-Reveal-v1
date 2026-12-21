@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rusthicrush.github.io/HMS-Reveal/sitemap.xml
